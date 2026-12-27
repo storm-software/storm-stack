@@ -166,7 +166,7 @@ catalog:
   log4brains: ^1.1.0
   magic-string: ^0.30.17
   memfs: ^4.17.2
-  minimatch: ^10.0.3
+  minimatch: ^11.0.0
   nanotar: ^0.2.0
   prettier: ^3.6.2
   nx: 21.5.3
